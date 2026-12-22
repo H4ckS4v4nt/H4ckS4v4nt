@@ -3,7 +3,6 @@ A security researcher focused on understanding how systems work, identifying vul
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=H4ckS4v4nt&show_icons=true&theme=github_dark" height="180" alt="GitHub Statistics" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=H4ckS4v4nt&layout=compact&theme=github_dark" height="180" alt="Top Languages" />
-</p>
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=H4ckS4v4nt&show_icons=true&theme=github_dark)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=H4ckS4v4nt&layout=compact&theme=github_dark)
