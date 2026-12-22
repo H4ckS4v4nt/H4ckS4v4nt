@@ -14,38 +14,7 @@ A security researcher focused on understanding how systems work, identifying vul
 
 ---
 
-## `01` // AREAS OF INTEREST
-
-- 🌐 **Web Application Security** — Authentication, authorization, injection, business logic vulnerabilities.
-- 🔎 **Penetration Testing** — Reconnaissance, enumeration, exploitation, privilege escalation.
-- 🧬 **Vulnerability Research** — CVE analysis, root-cause analysis, proof-of-concept development.
-- 🐧 **Linux Security** — System internals, enumeration, permissions, privilege escalation.
-- 🛠️ **Security Engineering** — Python, Bash, scripting, and custom security utilities.
-- 🏴‍☠️ **CTF & Security Labs** — Practical exploitation and technical problem-solving.
-
----
-
-## `02` // SECURITY ARSENAL
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black" />
-  <img src="https://img.shields.io/badge/PortSwigger-FF6633?style=for-the-badge" />
-</p>
-
-### Languages & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,linux,kali,docker,git,github,js,sqlite,vscode&theme=dark&perline=5" />
-</p>
-
----
-
-## `06` // GITHUB ANALYTICS
+## GITHUB ANALYTICS
 
 ### GitHub Statistics
 
@@ -74,7 +43,7 @@ A security researcher focused on understanding how systems work, identifying vul
 
 ---
 
-## `08` // RESPONSIBLE RESEARCH
+## RESPONSIBLE RESEARCH
 
 All research, scripts, proof-of-concepts, and demonstrations published here are intended for educational purposes and authorized security testing.
 
@@ -84,38 +53,7 @@ I support responsible vulnerability disclosure, ethical security research, and c
 
 ---
 
-## `09` // CONNECT
-
-<p align="center">
-  <a href="https://github.com/H4ckS4v4nt">
-    <img src="https://img.shields.io/badge/GitHub-H4ckS4v4nt-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="YOUR_GITBOOK_URL">
-    <img src="https://img.shields.io/badge/GitBook-Knowledge%20Base-BBDDE5?style=for-the-badge&logo=gitbook&logoColor=black" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=H4ckS4v4nt&color=00FF41&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
-
----
-
-<p align="center">
-  <samp>
-    [ LEARN ] ━ [ INVESTIGATE ] ━ [ EXPLOIT RESPONSIBLY ] ━ [ BUILD ]
-  </samp>
-</p>
-
 <p align="center">
   <b>H4ckS4v4nt © 2026</b>
 </p>
 
-\<p align="center">   \<samp>     [ LEARN ] ━ [ INVESTIGATE ] ━ [ EXPLOIT RESPONSIBLY ] ━ [ BUILD ]   \</samp> \</p>
-
-\<p align="center">
-&#x20; \<b>H4ckS4v4nt © 2026\</b>
-\</p>
