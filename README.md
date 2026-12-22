@@ -1,1 +1,5 @@
 A security researcher focused on understanding how systems work, identifying vulnerabilities and developing practical offensive security skills.
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=H4ckS4v4nt&show_icons=true&theme=github_dark)
