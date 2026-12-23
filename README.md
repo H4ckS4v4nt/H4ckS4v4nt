@@ -26,6 +26,6 @@ A security researcher focused on understanding how systems work, identifying vul
 ---
 
 <p align="center">
-  <b>H4ckS4v4nt © 2026</b>
+  <b>H4ckS4v4nt © 2026 </b>
 </p>
 
